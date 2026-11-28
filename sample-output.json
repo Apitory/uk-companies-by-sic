@@ -1,0 +1,211 @@
+[
+  {
+    "companyNumber": "10122954",
+    "companyName": "DRAGONS HEAD SHOP LTD",
+    "companyStatus": "active",
+    "companyStatusDetail": null,
+    "companyType": "ltd",
+    "companySubtype": null,
+    "jurisdiction": "england-wales",
+    "dateOfCreation": "2016-04-14",
+    "dateOfCessation": null,
+    "registeredOfficeAddress": {
+      "careOf": null,
+      "poBox": null,
+      "premises": null,
+      "addressLine1": "14 Broadview Road",
+      "addressLine2": null,
+      "locality": "London",
+      "region": null,
+      "postalCode": "SW16 5AU",
+      "country": "England"
+    },
+    "sicCodes": [
+      "47910",
+      "62012"
+    ],
+    "previousCompanyNames": [],
+    "accounts": {
+      "nextDue": "2024-01-31",
+      "nextMadeUpTo": "2023-04-30",
+      "overdue": true,
+      "lastAccountsMadeUpTo": "2022-04-30",
+      "lastAccountsType": "micro-entity",
+      "accountingReferenceDate": {
+        "day": "30",
+        "month": "04"
+      }
+    },
+    "confirmationStatement": {
+      "nextDue": "2024-02-23",
+      "nextMadeUpTo": "2024-02-09",
+      "overdue": true,
+      "lastMadeUpTo": "2023-02-09"
+    },
+    "hasCharges": false,
+    "hasInsolvencyHistory": false,
+    "canFile": true,
+    "officers": [
+      {
+        "name": "POLESCHENKO, Dmitry",
+        "role": "director",
+        "occupation": null,
+        "nationality": "Belarusian",
+        "dateOfBirth": {
+          "month": 9,
+          "year": 1984
+        },
+        "appointedOn": "2016-04-14",
+        "resignedOn": null,
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "14",
+          "addressLine1": "Broadview Road",
+          "addressLine2": null,
+          "locality": "London",
+          "region": null,
+          "postalCode": "SW16 5AU",
+          "country": "England"
+        },
+        "identification": null
+      },
+      {
+        "name": "ALBURY, Matthew Terry",
+        "role": "director",
+        "occupation": null,
+        "nationality": "Australian",
+        "dateOfBirth": {
+          "month": 7,
+          "year": 1980
+        },
+        "appointedOn": "2019-01-29",
+        "resignedOn": "2019-04-20",
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "14",
+          "addressLine1": "Broadview Road",
+          "addressLine2": null,
+          "locality": "London",
+          "region": null,
+          "postalCode": "SW16 5AU",
+          "country": "England"
+        },
+        "identification": null
+      },
+      {
+        "name": "BROOK, Lee",
+        "role": "director",
+        "occupation": null,
+        "nationality": "English",
+        "dateOfBirth": {
+          "month": 3,
+          "year": 1973
+        },
+        "appointedOn": "2016-04-14",
+        "resignedOn": "2023-10-18",
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "14",
+          "addressLine1": "Broadview Road",
+          "addressLine2": null,
+          "locality": "London",
+          "region": null,
+          "postalCode": "SW16 5AU",
+          "country": "England"
+        },
+        "identification": null
+      },
+      {
+        "name": "CARVALHO DE MAGALHAES, David",
+        "role": "director",
+        "occupation": null,
+        "nationality": "Portuguese",
+        "dateOfBirth": {
+          "month": 5,
+          "year": 1976
+        },
+        "appointedOn": "2017-01-11",
+        "resignedOn": "2017-04-10",
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "39 Bourne House",
+          "addressLine1": "Worsopp Drive",
+          "addressLine2": null,
+          "locality": "London",
+          "region": null,
+          "postalCode": "SW4 9QN",
+          "country": "England"
+        },
+        "identification": null
+      }
+    ],
+    "officersCount": 4,
+    "personsWithSignificantControl": [
+      {
+        "name": "Mr Lee Brook",
+        "kind": "individual-person-with-significant-control",
+        "notifiedOn": "2016-04-14",
+        "ceasedOn": null,
+        "naturesOfControl": [
+          "ownership-of-shares-25-to-50-percent"
+        ],
+        "dateOfBirth": {
+          "month": 3,
+          "year": 1973
+        },
+        "nationality": "English",
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "14",
+          "addressLine1": "Broadview Road",
+          "addressLine2": null,
+          "locality": "London",
+          "region": null,
+          "postalCode": "SW16 5AU",
+          "country": "England"
+        },
+        "statement": null
+      },
+      {
+        "name": "Mr Dmitry Poleschenko",
+        "kind": "individual-person-with-significant-control",
+        "notifiedOn": "2016-04-14",
+        "ceasedOn": null,
+        "naturesOfControl": [
+          "ownership-of-shares-25-to-50-percent"
+        ],
+        "dateOfBirth": {
+          "month": 9,
+          "year": 1984
+        },
+        "nationality": "Belarusian",
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "14",
+          "addressLine1": "Broadview Road",
+          "addressLine2": null,
+          "locality": "London",
+          "region": null,
+          "postalCode": "SW16 5AU",
+          "country": "England"
+        },
+        "statement": null
+      }
+    ],
+    "pscCount": 2,
+    "source": "companies-house-api",
+    "fetchedAt": "2026-11-26T07:31:22.755Z"
+  }
+]
