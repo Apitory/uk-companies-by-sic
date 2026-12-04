@@ -74,7 +74,7 @@ A **full record costs $0.001 per company — $1.00 per 1,000**. Company-only rec
 
 **[UK Companies by SIC Code — Industry Finder (Live) — Apify Store](https://apify.com/apitory/uk-companies-by-sic)**
 
-Two things worth knowing, from the listing: a company's filed SIC codes describe what it *says* it does — the register search matches the filing, not the trading reality. And the register contains **no email addresses, phone numbers, or websites** — this Actor does not invent them. Officer and PSC entries are personal data held on a public register: use them for market research, due diligence, and company research; you are responsible for your own UK GDPR / PECR compliance, and this data must not be treated as a marketing contact list. Support: apitoryhq@gmail.com.
+Two things worth knowing, from the listing: a company's filed SIC codes describe what it *says* it does — the register search matches the filing, not the trading reality. And the register contains **no email addresses, phone numbers, or websites** — this Actor does not invent them. Officer and PSC entries are personal data held on a public register: use them for market research, due diligence, and company research; you are responsible for your own UK GDPR / PECR compliance, and this data must not be treated as a marketing contact list. Support: support@apitory.com.
 
 ---
 
